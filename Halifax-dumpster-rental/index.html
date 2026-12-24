@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Halifax Dumpster Rental & Bin Quotes | Residential & Construction</title>
-  <meta name="description" content="Planning a renovation or cleanout in Halifax, Dartmouth, Bedford or Sackville? Explore dumpster sizes, rental cost factors and prepare a local bin rental quote request.">
-  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Need a dumpster in Halifax, Dartmouth, Bedford or Sackville? Request a free local bin rental quote for cleanouts, renovations or construction. Call 902-233-4951.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://halifaxdumpsterrental.ca/">
   <meta property="og:title" content="Halifax Dumpster Rental | Find the Right Bin">
   <meta property="og:description" content="Plan your next cleanout, renovation or job site with a local dumpster rental quote. Explore bin sizes and cost factors across Halifax Regional Municipality.">
@@ -17,7 +17,7 @@
   <link rel="preload" as="image" href="assets/dumpster-driveway.webp">
   <link rel="stylesheet" href="assets/style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Halifax Dumpster Rental","url":"https://halifaxdumpsterrental.ca/","inLanguage":"en-CA","description":"Independent information and quote-referral concept for dumpster and disposal bin rentals in Halifax Regional Municipality."},{"@type":"WebPage","name":"Halifax Dumpster Rental & Bin Quotes","url":"https://halifaxdumpsterrental.ca/","description":"Dumpster sizes, rental pricing factors and quote preparation for Halifax-area projects.","inLanguage":"en-CA","about":{"@type":"Thing","name":"Dumpster and roll-off bin rental"}},{"@type":"Service","name":"Dumpster rental quote referral","serviceType":"Independent dumpster rental quote referral","areaServed":{"@type":"AdministrativeArea","name":"Halifax Regional Municipality, Nova Scotia, Canada"},"description":"Prepare a request for an independent local rental provider. This private preview does not accept or transmit live enquiries."}]}
+  {"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Halifax Dumpster Rental","url":"https://halifaxdumpsterrental.ca/","inLanguage":"en-CA","description":"Independent information and quote-referral service for dumpster and disposal bin rentals in Halifax Regional Municipality."},{"@type":"WebPage","name":"Halifax Dumpster Rental & Bin Quotes","url":"https://halifaxdumpsterrental.ca/","description":"Dumpster sizes, rental pricing factors and free quote requests for Halifax-area projects.","inLanguage":"en-CA","about":{"@type":"Thing","name":"Dumpster and roll-off bin rental"}},{"@type":"Service","name":"Dumpster rental quote referral","serviceType":"Independent dumpster rental quote referral","areaServed":{"@type":"AdministrativeArea","name":"Halifax Regional Municipality, Nova Scotia, Canada"},"description":"Request a quote from an independent local rental provider for home or construction projects in Halifax Regional Municipality.","provider":{"@type":"Organization","name":"Halifax Dumpster Rental","url":"https://halifaxdumpsterrental.ca/","telephone":"+19022334951","description":"Independent dumpster rental referral service, not a dumpster operator."}}]}
   </script>
 </head>
 <body>
@@ -34,7 +34,7 @@
       <a href="#areas">Service areas</a>
       <a href="#faq">FAQs</a>
     </nav>
-    <a href="#quote" class="btn btn-small">Get a quote</a>
+    <div class="nav-actions"><a class="nav-phone" href="tel:+19022334951" aria-label="Call Halifax Dumpster Rental at 902-233-4951">902-233-4951</a><a href="#quote" class="btn btn-small">Get a quote</a></div>
   </div>
 </header>
 <main id="main">
@@ -43,7 +43,7 @@
     <div class="hero-copy">
       <div class="location"><span aria-hidden="true"></span> Halifax Regional Municipality, NS</div>
       <h1>Dumpster rental in Halifax, <em>made simple.</em></h1>
-      <p class="hero-text">Find the right disposal bin for your home cleanout, renovation or construction project. Prepare a quote request for a local rental provider in minutes.</p>
+      <p class="hero-text">Find the right disposal bin for your home cleanout, renovation or construction project. Request a quote from a local rental provider in minutes.</p>
       <div class="hero-actions"><a class="btn btn-primary" href="#quote">Get my free quote</a><a class="underlink" href="#sizes">Explore bin sizes</a></div>
       <p class="hero-note">Residential & commercial projects · No obligation</p>
     </div>
@@ -67,11 +67,12 @@
       <h2>Start with a free rental quote.</h2>
       <p>Tell us what you're clearing out, where you need the bin and when you need it. The rental company sets the final price and confirms availability.</p>
       <div class="quote-tip"><strong>Planning a larger job?</strong><p>Tell us if you need multiple bins, recurring pickups or commercial construction waste service.</p></div>
-      <p class="small">Halifax Dumpster Rental is an independent referral concept, not a waste-hauling company.</p>
+      <p class="small">Halifax Dumpster Rental is an independent referral service, not a waste-hauling company. We may earn a referral fee from a rental provider.</p>
     </div>
     <div class="form-card">
       <div class="form-head"><h3>Request a dumpster quote</h3><p>Tell us a little about your project.</p></div>
-      <form id="quoteForm">
+      <form id="quoteForm" action="https://formspree.io/f/xaejlrzv" method="POST">
+        <input type="hidden" name="_subject" value="New Halifax dumpster rental quote request">
         <div class="field-row">
           <label>Project location<select name="area" id="area" required><option value="">Select your area</option><option>Halifax</option><option>Dartmouth</option><option>Bedford</option><option>Lower Sackville</option><option>Cole Harbour</option><option>Fall River</option><option>Hammonds Plains</option><option>Timberlea</option><option>Tantallon</option><option>Other HRM community</option></select></label>
           <label>Postal code<input name="postal" placeholder="B3H 1A1" autocomplete="postal-code" pattern="[A-Za-z][0-9][A-Za-z][ ]?[0-9][A-Za-z][0-9]" title="Enter a Canadian postal code such as B3H 1A1" required></label>
@@ -86,14 +87,14 @@
         </div>
         <label>Additional details <span class="optional">(optional)</span><textarea name="notes" rows="2" placeholder="Type of debris, driveway access, or special delivery instructions"></textarea></label>
         <div class="field-row">
-          <label>Name<input name="name" autocomplete="name" placeholder="Your name"></label>
-          <label>Phone or email<input name="contact" autocomplete="off" placeholder="Preferred contact"></label>
+          <label>Name<input name="name" autocomplete="name" placeholder="Your name" maxlength="100" required></label>
+          <label>Phone or email<input name="contact" id="contact" autocomplete="off" placeholder="Phone number or email" maxlength="150" required></label>
         </div>
-        <label class="consent"><input type="checkbox" name="referral_consent" required><span>I agree to have my contact and project details shared with a local dumpster rental provider so they can contact me with a quote. <a href="privacy.html" style="text-decoration:underline">Privacy &amp; disclosure.</a></span></label>
-        <div class="draft-notice" id="demoNotice"><strong>Private website preview.</strong> No information is stored, sent to a rental company or used to contact you. Use sample details when testing.</div>
-        <button class="btn btn-primary full" type="submit" aria-describedby="demoNotice">Preview my quote request</button>
+        <label class="consent"><input type="checkbox" name="referral_consent" value="Agreed to referral and contact" required><span>I agree that Halifax Dumpster Rental may process my inquiry through Formspree and share my contact and project details with a local rental provider to arrange a quote. I understand that the provider may pay Halifax Dumpster Rental a referral fee. <a href="privacy.html" style="text-decoration:underline">Privacy &amp; disclosure.</a></span></label>
+        <div class="form-error" id="formError" role="alert" hidden></div><p class="form-help" id="submitHelp">No obligation. Prefer to speak with someone? <a href="tel:+19022334951">Call 902-233-4951</a>.</p>
+        <button class="btn btn-primary full" type="submit" id="submitQuote" aria-describedby="submitHelp">Request my free quote</button>
       </form>
-      <div class="result" id="quoteResult" hidden role="status" aria-live="polite"><h3>Your request is ready to preview.</h3><p id="summary"></p><p>No request was sent. The live referral form will be enabled once a provider and data-sharing process are in place.</p><button type="button" class="btn btn-outline full" id="editRequest">Edit my request</button></div>
+      <div class="result" id="quoteResult" hidden role="status" aria-live="polite" tabindex="-1"><h3>Thanks! Your request has been received.</h3><p id="summary"></p><p>We will review your request and work to connect you with a local rental provider. The provider confirms availability and the final price. Need to update your request? Call <a href="tel:+19022334951">902-233-4951</a>.</p><button type="button" class="btn btn-outline full" id="newRequest">Start a new request</button></div>
     </div>
   </div>
 </section>
@@ -121,7 +122,7 @@
       <div class="price">$249–$300<span>CAD</span></div>
       <p>Before applicable fees and tax.</p>
       <div class="price-items"><div><span>Rental period</span><strong>Confirm days included</strong></div><div><span>Delivery & pickup</span><strong>Ask what's included</strong></div><div><span>Disposal & weight</span><strong>Confirm material and tonnage</strong></div><div><span>Overage, fuel & tax</span><strong>Request full total</strong></div></div>
-      <a href="#quote" class="btn btn-primary full">Prepare my quote request</a>
+      <a href="#quote" class="btn btn-primary full">Request my free quote</a>
     </div>
   </div>
 </section>
@@ -130,7 +131,7 @@
     <div class="section-heading"><div><div class="eyebrow">How it works</div><h2>From project to pickup.</h2></div></div>
     <div class="process-grid">
       <article><span class="step-icon">1</span><h3>Describe your project</h3><p>Choose your location, debris type, estimated size and rental dates.</p></article>
-      <article><span class="step-icon">2</span><h3>Confirm your quote</h3><p>When the live service is linked, a local rental provider can confirm availability, bin size, total price and terms.</p></article>
+      <article><span class="step-icon">2</span><h3>Confirm your quote</h3><p>A local rental provider can confirm availability, bin size, total price and terms after reviewing your request.</p></article>
       <article><span class="step-icon">3</span><h3>Arrange delivery and pickup</h3><p>Book directly with the rental company, fill the bin according to its rules, and arrange pickup.</p></article>
     </div>
   </div>
@@ -151,14 +152,14 @@
       <details><summary>What size dumpster do I need for a renovation?</summary><p>A 10-yard bin may suit a small project, a 14–15-yard bin may work for a room renovation, and a 20-yard bin may suit larger jobs. Major construction may need a 30–40-yard container. Ask the provider about actual dimensions and permissible weight.</p></details>
       <details><summary>Can I put construction debris, concrete or shingles in a bin?</summary><p>Acceptance depends on the provider and disposal facility. Construction debris may need to be separated; concrete, soil or shingles can have special weight limits. Don't put hazardous waste, chemicals or restricted materials in an ordinary dumpster. Confirm exactly what your provider accepts.</p><p>See the <a href="https://cdn.halifax.ca/sites/default/files/documents/city-hall/legislation-by-laws/by-laws-600.pdf" target="_blank" rel="noopener">municipal solid-waste by-law</a> for local disposal requirements.</p></details>
       <details><summary>Can a dumpster be placed on the street?</summary><p>Street or sidewalk placement may require permission or a municipal permit. Confirm the location with both your rental provider and Halifax Regional Municipality before delivery. See <a href="https://www.halifax.ca/sites/default/files/documents/city-hall/legislation-by-laws/By-LawS-300.pdf" target="_blank" rel="noopener">HRM's streets by-law</a>.</p></details>
-      <details><summary>Do you deliver the dumpsters yourself?</summary><p>No. Halifax Dumpster Rental is an independent referral concept, not a dumpster operator. The provider will be responsible for quoting, booking, delivery, pickup and proper disposal. This private preview does not yet have a connected provider.</p></details>
+      <details><summary>Do you deliver the dumpsters yourself?</summary><p>No. Halifax Dumpster Rental is an independent referral service, not a dumpster operator. We work to connect you with an available local rental provider, who is responsible for quoting, booking, delivery, pickup and proper disposal. A provider may pay us a referral fee. Rental availability is not guaranteed.</p></details>
       <details><summary>Can contractors book multiple bins?</summary><p>Tell the provider about your job site, expected debris, approximate schedule and the number of exchanges needed. Multiple-bin and recurring pickup agreements are quoted individually.</p></details>
     </div>
   </div>
 </section>
 <section class="final-cta"><div class="wrap final-layout"><div><h2>Ready to make space?</h2><p>Start with your project details and find the right bin for your job.</p></div><a class="btn btn-primary" href="#quote">Get my free quote</a></div></section>
 </main>
-<footer><div class="wrap footer-top"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>HALIFAX<span class="brand-sub">DUMPSTER RENTAL</span></span></a><p>Independent rental quote referral concept in Halifax, Nova Scotia. Not a waste-hauling company. <a href="#quote">Private preview only.</a></p></div><div class="wrap footer-bottom"><span>© <span id="year">2026</span> Halifax Dumpster Rental</span><a href="privacy.html">Privacy & referral disclosure</a></div></footer>
+<footer><div class="wrap footer-top"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>HALIFAX<span class="brand-sub">DUMPSTER RENTAL</span></span></a><p>Independent rental quote referral service in Halifax, Nova Scotia. Not a waste-hauling company. <a href="tel:+19022334951">902-233-4951</a></p></div><div class="wrap footer-bottom"><span>© <span id="year">2027</span> Halifax Dumpster Rental</span><a href="privacy.html">Privacy & referral disclosure</a></div></footer>
 <script src="assets/app.js" defer></script>
 </body>
 </html>
