@@ -1,0 +1,3 @@
+# Private development preview: block indexing until a provider and consent workflow are configured.
+User-agent: *
+Disallow: /
